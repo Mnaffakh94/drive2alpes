@@ -17,6 +17,11 @@ function configuration() {
   return cle && marchand ? { cle, marchand } : null;
 }
 
+/* Dit quelles variables manquent (jamais leur valeur), pour aider au diagnostic */
+function variablesManquantes() {
+  return ["SUMUP_API_KEY", "SUMUP_MERCHANT_CODE"].filter(n => !(process.env[n] || "").trim());
+}
+
 /* Lit le corps JSON envoyé par le navigateur (20 ko maximum) */
 function lireCorps(event) {
   if (event.httpMethod !== "POST") return { erreur: reponse(405, { erreur: "methode" }) };
@@ -56,4 +61,4 @@ async function chercherParReference(conf, numero) {
 
 const codeTransaction = c => (c && (c.transaction_code || (Array.isArray(c.transactions) && c.transactions.map(t => t.transaction_code).find(Boolean)))) || "";
 
-module.exports = { TARIFS, RE_NUMERO, reponse, configuration, lireCorps, recalculer, appelSumup, chercherParReference, codeTransaction };
+module.exports = { variablesManquantes, TARIFS, RE_NUMERO, reponse, configuration, lireCorps, recalculer, appelSumup, chercherParReference, codeTransaction };

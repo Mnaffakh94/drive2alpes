@@ -8,7 +8,7 @@ const S = require("../lib/sumup.js");
 
 exports.handler = async (event) => {
   const conf = S.configuration();
-  if (!conf) return S.reponse(503, { erreur: "configuration" });   // variables SUMUP_* absentes dans Netlify
+  if (!conf) return S.reponse(503, { erreur: "configuration", manque: S.variablesManquantes() });   // variables SUMUP_* absentes dans Netlify
   const { corps, erreur } = S.lireCorps(event);
   if (erreur) return erreur;
   const numero = String(corps.numero || "");

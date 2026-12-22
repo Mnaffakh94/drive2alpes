@@ -9,7 +9,7 @@ const S = require("../lib/sumup.js");
 
 exports.handler = async (event) => {
   const conf = S.configuration();
-  if (!conf) return S.reponse(503, { erreur: "configuration" });
+  if (!conf) return S.reponse(503, { erreur: "configuration", manque: S.variablesManquantes() });
   const { corps, erreur } = S.lireCorps(event);
   if (erreur) return erreur;
   const numero = String(corps.numero || "");
