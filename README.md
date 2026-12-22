@@ -16,3 +16,5 @@ Netlify → Site configuration → Environment variables (jamais dans ce dépôt
 Après les avoir ajoutées : Deploys → Trigger deploy → Deploy site.
 
 Les tarifs (et le pourcentage d'acompte, `acomptePourcent`) sont dans `js/tarifs.js`.
+
+_Dernière mise à jour : 22 décembre 2026 (variables SumUp configurées dans Netlify)._
