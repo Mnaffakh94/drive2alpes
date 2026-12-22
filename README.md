@@ -17,4 +17,4 @@ Après les avoir ajoutées : Deploys → Trigger deploy → Deploy site.
 
 Les tarifs (et le pourcentage d'acompte, `acomptePourcent`) sont dans `js/tarifs.js`.
 
-_Dernière mise à jour : 22 décembre 2026 (variables SumUp configurées dans Netlify)._
+_Dernière mise à jour : 22 décembre 2026, 2e déploiement (variables SumUp corrigées)._
