@@ -1,0 +1,24 @@
+# DRIVE2ALPES – réglages Netlify (site statique + 2 fonctions de paiement SumUp)
+# La clé SumUp se colle UNIQUEMENT dans Netlify > Site configuration > Environment variables :
+#   SUMUP_API_KEY        (clé API secrète SumUp, commence par sup_sk_)
+#   SUMUP_MERCHANT_CODE  (code marchand SumUp, commence par M)
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+  included_files = ["js/tarifs.js"]
+
+# Le code des fonctions n'a pas à être visible comme une page du site
+[[redirects]]
+  from = "/netlify/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/netlify.toml"
+  to = "/404.html"
+  status = 404
+  force = true
