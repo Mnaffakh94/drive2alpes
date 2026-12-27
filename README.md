@@ -1,6 +1,6 @@
 # DRIVE2ALPES
 
-Site de drive2alpes.netlify.app : transferts en van Mercedes 7 places (aéroports, villes, stations de ski).
+Site de drive2alpes.com (aussi accessible sur drive2alpes.netlify.app) : transferts en van Mercedes 7 places (aéroports, villes, stations de ski).
 
 ## Mise en ligne
 Netlify déploie automatiquement ce dépôt à chaque modification (pas de build, dossier publié : la racine).
