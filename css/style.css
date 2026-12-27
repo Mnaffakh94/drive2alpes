@@ -200,7 +200,7 @@
   footer .marque i{color:var(--aube)}
   footer .bas{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid rgba(255,255,255,.1);padding-top:20px}
 
-  .flottant{position:fixed;right:18px;bottom:18px;z-index:90;width:58px;height:58px;border-radius:50%;background:var(--vert);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.45);transition:transform .2s}
+  .flottant{position:fixed;right:18px;bottom:72px;z-index:90;width:58px;height:58px;border-radius:50%;background:var(--vert);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.45);transition:transform .2s}
   .flottant:hover{transform:scale(1.06)}
   .flottant svg{width:28px;height:28px;fill:#fff}
 
