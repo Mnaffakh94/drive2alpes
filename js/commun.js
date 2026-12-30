@@ -120,8 +120,13 @@ document.addEventListener("click", e => {
   const a = e.target.closest && e.target.closest("a[href]");
   if (!a) return;
   const h = a.getAttribute("href") || "";
-  if (h.startsWith("tel:")) suivre("click_call");
-  else if (/^https:\/\/(wa\.me|api\.whatsapp\.com)\//.test(h)) suivre("click_whatsapp");
+  if (h.startsWith("tel:")) {
+    suivre("click_call");
+    suivre("conversion", { send_to: "AW-18593137034/X4FbCPnQvr4dEIqD86FF", value: 1.0, currency: "EUR", transport_type: "beacon" });  // Google Ads : « Clic Appeler (site) »
+  } else if (/^https:\/\/(wa\.me|api\.whatsapp\.com)\//.test(h)) {
+    suivre("click_whatsapp");
+    suivre("conversion", { send_to: "AW-18593137034/9SP_CKTJvb4dEIqD86FF", value: 1.0, currency: "EUR", transport_type: "beacon" });  // Google Ads : « Réservation WhatsApp (site) »
+  }
 }, true);
 
 /* ---------- Référencement : adresse canonique selon la langue de l'adresse (?lang=xx) ---------- */
